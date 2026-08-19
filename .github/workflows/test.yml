@@ -1,0 +1,14 @@
+name: Ticket site test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check ticket site
+        run: |
+          curl -I -L --max-time 30 \
+          "https://generalsale.tickets-aichi-nagoya2026.org/?parentCategory=3&eventCategory=9&eventVenue=56&eventDate=2026%2F10%2F03%2C2026%2F09%2F30%2C2026%2F10%2F01%2C2026%2F10%2F02"
